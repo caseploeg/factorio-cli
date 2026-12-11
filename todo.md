@@ -59,7 +59,7 @@ Are my mining drills keeping up with the furnaces? Is iron-plating supply low?
 
 ## Questions
 
-- what would a simple, but eventually succesful factorio bot look like? 
+- what would a simple, but eventually successful factorio bot look like? 
 - what does a sophisticated factorio bot look like?
 - what does an optimized path look like?
 
